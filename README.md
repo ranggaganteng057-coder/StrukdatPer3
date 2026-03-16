@@ -1,0 +1,1 @@
+# StrukdatPer3
